@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    HTTP без шифрования разрешён только для сервера разработки.
+    Адрес должен совпадать с server_url в values/server.xml.
+-->
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">10.111.70.81</domain>
+    </domain-config>
+</network-security-config>

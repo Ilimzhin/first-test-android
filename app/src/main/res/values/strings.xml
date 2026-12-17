@@ -1,0 +1,44 @@
+<resources>
+    <string name="app_name">First Test</string>
+
+    <string name="greeting_morning">Доброе утро</string>
+    <string name="greeting_day">Добрый день</string>
+    <string name="greeting_evening">Добрый вечер</string>
+    <string name="greeting_night">Доброй ночи</string>
+
+    <string name="progress_total">из %1$d</string>
+    <string name="progress_empty">Добавьте первую задачу на сегодня</string>
+    <string name="progress_start">Начните с любой задачи</string>
+    <string name="progress_done">Все задачи выполнены</string>
+    <plurals name="progress_left">
+        <item quantity="one">Осталась %1$d задача</item>
+        <item quantity="few">Осталось %1$d задачи</item>
+        <item quantity="many">Осталось %1$d задач</item>
+        <item quantity="other">Осталось %1$d задачи</item>
+    </plurals>
+
+    <string name="focus_title">Фокус</string>
+    <string name="focus_start">Запустить таймер</string>
+    <string name="focus_pause">Поставить на паузу</string>
+    <string name="focus_reset">Сбросить таймер</string>
+
+    <string name="water_title">Вода</string>
+    <string name="water_goal">из %1$d стаканов</string>
+    <string name="water_add">Добавить стакан</string>
+    <string name="water_remove">Убрать стакан</string>
+
+    <string name="tasks_title">Задачи</string>
+    <string name="tasks_empty">Список пуст. Напишите задачу в поле внизу.</string>
+    <string name="task_hint">Новая задача</string>
+    <string name="task_add">Добавить задачу</string>
+    <string name="task_delete">Удалить</string>
+    <string name="task_deleted">Задача удалена</string>
+    <string name="task_undo">Вернуть</string>
+
+    <string-array name="sample_tasks">
+        <item>Разобрать почту</item>
+        <item>Прогулка 30 минут</item>
+        <item>Прочитать 20 страниц</item>
+        <item>Спланировать завтра</item>
+    </string-array>
+</resources>

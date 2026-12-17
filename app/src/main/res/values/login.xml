@@ -1,0 +1,3 @@
+<resources>
+    <bool name="login_enabled">true</bool>
+</resources>

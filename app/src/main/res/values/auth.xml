@@ -1,0 +1,28 @@
+<resources>
+    <!--
+        Client ID типа «Web application» из Google Cloud Console (APIs & Services > Credentials).
+        Это не секрет. Пока строка пустая, вход через Google не работает.
+    -->
+    <string name="google_web_client_id" translatable="false">658778082199-fvg7d23b53sfdnucputj3unma97s04cl.apps.googleusercontent.com</string>
+
+    <string name="sign_in_title">Мой день</string>
+    <string name="sign_in_subtitle">Задачи, фокус и вода на одном экране</string>
+    <string name="sign_in_google">Войти через Google</string>
+    <string name="sign_in_hint">Если аккаунта ещё нет, мы предложим его создать</string>
+
+    <string name="register_title">Создайте аккаунт</string>
+    <string name="register_subtitle">%1$s ещё не зарегистрирован</string>
+    <string name="register_name">Как вас зовут</string>
+    <string name="register_submit">Зарегистрироваться</string>
+    <string name="register_cancel">Выбрать другой аккаунт</string>
+
+    <string name="account_menu">Аккаунт</string>
+    <string name="sign_out">Выйти</string>
+
+    <string name="auth_error_not_configured">Вход не настроен: укажите google_web_client_id в auth.xml</string>
+    <string name="auth_error_no_account">На устройстве нет доступного аккаунта Google. Добавьте его в настройках.</string>
+    <string name="auth_error_server">Сервер недоступен. Проверьте, что он запущен, а телефон подключён к той же сети.</string>
+    <string name="auth_error_local_network">Чтобы подключиться к серверу, разрешите доступ к локальной сети.</string>
+    <string name="auth_error_google_token">Сервер не принял вход через Google. Попробуйте войти ещё раз.</string>
+    <string name="auth_error_unknown">Не получилось войти. Попробуйте ещё раз.</string>
+</resources>

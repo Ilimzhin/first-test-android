@@ -1,0 +1,4 @@
+<resources>
+    <!-- При смене адреса поменяйте его и в xml/network_security_config.xml -->
+    <string name="server_url" translatable="false">http://10.111.70.81:8008</string>
+</resources>
