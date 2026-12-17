@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Данные аккаунта и сессия остаются только на этом устройстве. -->
+<!-- Сессия остаётся на этом устройстве, а фото не помещаются в лимит резервной копии (25 МБ). -->
 <full-backup-content>
     <exclude domain="sharedpref" path="session.xml" />
+    <exclude domain="file" path="photos" />
 </full-backup-content>

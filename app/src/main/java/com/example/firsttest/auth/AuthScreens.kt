@@ -50,9 +50,9 @@ import androidx.compose.ui.text.input.KeyboardCapitalization
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.example.firsttest.R
-import com.example.firsttest.home.accentContainer
-import com.example.firsttest.home.flowingBackground
-import com.example.firsttest.home.rememberAnimationClock
+import com.example.firsttest.ui.accentContainer
+import com.example.firsttest.ui.flowingBackground
+import com.example.firsttest.ui.rememberAnimationClock
 import com.example.firsttest.ui.theme.FirstTestTheme
 
 /** Пускает к [content] только вошедшего пользователя, остальным показывает вход или регистрацию. */

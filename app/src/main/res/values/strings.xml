@@ -1,44 +1,129 @@
 <resources>
-    <string name="app_name">First Test</string>
+    <string name="app_name">4o4ok</string>
+
+    <string name="add">Добавить</string>
+    <string name="save">Сохранить</string>
+    <string name="cancel">Отмена</string>
+    <string name="delete">Удалить</string>
+    <string name="edit">Изменить</string>
+    <string name="undo">Вернуть</string>
+    <string name="back">Назад</string>
+    <string name="more">Ещё</string>
+
+    <string name="today">Сегодня</string>
+    <string name="tomorrow">Завтра</string>
+    <string name="date_at_time">%1$s, в %2$s</string>
+
+    <string name="tab_home">Главная</string>
+    <string name="tab_notes">Заметки</string>
+    <string name="tab_calendar">Календарь</string>
+    <string name="tab_habits">Привычки</string>
+    <string name="tab_focus">Фокус</string>
 
     <string name="greeting_morning">Доброе утро</string>
     <string name="greeting_day">Добрый день</string>
     <string name="greeting_evening">Добрый вечер</string>
     <string name="greeting_night">Доброй ночи</string>
 
-    <string name="progress_total">из %1$d</string>
-    <string name="progress_empty">Добавьте первую задачу на сегодня</string>
-    <string name="progress_start">Начните с любой задачи</string>
-    <string name="progress_done">Все задачи выполнены</string>
-    <plurals name="progress_left">
-        <item quantity="one">Осталась %1$d задача</item>
-        <item quantity="few">Осталось %1$d задачи</item>
-        <item quantity="many">Осталось %1$d задач</item>
-        <item quantity="other">Осталось %1$d задачи</item>
+    <string name="home_next_event">Ближайший план</string>
+    <string name="home_no_events">Планов пока нет</string>
+    <string name="home_no_events_hint">Добавьте встречу или дело, и мы напомним вовремя</string>
+    <string name="home_today">Сегодня в календаре</string>
+    <string name="home_notes_empty">Создайте группу</string>
+    <string name="home_habits_empty">Начните первую</string>
+    <string name="home_habits_done">из %1$d сегодня</string>
+    <plurals name="home_groups">
+        <item quantity="one">в %1$d группе</item>
+        <item quantity="few">в %1$d группах</item>
+        <item quantity="many">в %1$d группах</item>
+        <item quantity="other">в %1$d группах</item>
     </plurals>
 
-    <string name="focus_title">Фокус</string>
+    <string name="notes_empty">Создайте группу, например «Работа» или «Покупки», и добавляйте в неё заметки.</string>
+    <string name="group_new">Новая группа</string>
+    <string name="group_edit">Изменить группу</string>
+    <string name="group_name">Название</string>
+    <string name="group_color">Цвет %1$d</string>
+    <string name="group_delete_title">Удалить группу «%1$s»?</string>
+    <string name="group_delete_text">Все заметки и фото в ней тоже удалятся. Вернуть их не получится.</string>
+    <string name="group_no_notes">Нет заметок</string>
+    <string name="group_all_closed">Всё закрыто</string>
+    <plurals name="group_open">
+        <item quantity="one">%1$d открытая</item>
+        <item quantity="few">%1$d открытые</item>
+        <item quantity="many">%1$d открытых</item>
+        <item quantity="other">%1$d открытых</item>
+    </plurals>
+    <string name="note_hint">Новая заметка</string>
+    <string name="note_untitled">Без названия</string>
+    <string name="note_title">Заголовок</string>
+    <string name="note_text">Текст заметки</string>
+    <string name="note_close">Закрыть заметку</string>
+    <string name="note_reopen">Открыть снова</string>
+    <string name="note_closed_section">Закрытые: %1$d</string>
+    <string name="note_deleted">Заметка удалена</string>
+    <string name="note_delete_title">Удалить заметку?</string>
+    <string name="note_delete_text">Текст и фото удалятся. Вернуть их не получится.</string>
+    <string name="group_empty">Здесь пока пусто. Напишите первую заметку внизу.</string>
+    <string name="photo_add">Добавить фото</string>
+    <string name="photo_open">Фото %1$d</string>
+    <string name="photo_delete">Удалить фото</string>
+    <string name="photo_error">Не получилось добавить фото</string>
+    <plurals name="photo_count">
+        <item quantity="one">%1$d фото</item>
+        <item quantity="few">%1$d фото</item>
+        <item quantity="many">%1$d фото</item>
+        <item quantity="other">%1$d фото</item>
+    </plurals>
+
+    <string name="channel_events">Напоминания о планах</string>
+    <string name="channel_focus">Окончание фокус-сессии</string>
+    <string name="month_previous">Предыдущий месяц</string>
+    <string name="month_next">Следующий месяц</string>
+    <plurals name="day_events">
+        <item quantity="one">%1$d план</item>
+        <item quantity="few">%1$d плана</item>
+        <item quantity="many">%1$d планов</item>
+        <item quantity="other">%1$d плана</item>
+    </plurals>
+    <string name="event_new">Новый план</string>
+    <string name="event_edit">Изменить план</string>
+    <string name="event_title">Что запланировано</string>
+    <string name="event_date">Дата</string>
+    <string name="event_time">Время</string>
+    <string name="event_remind">Напомнить</string>
+    <string name="event_past">Это время уже прошло, напоминания не будет</string>
+    <string name="event_deleted">План удалён</string>
+    <string name="day_empty">На этот день планов нет</string>
+    <string name="remind_none">Не напоминать</string>
+    <string name="remind_start">В момент начала</string>
+    <string name="remind_10">За 10 минут</string>
+    <string name="remind_30">За 30 минут</string>
+    <string name="remind_60">За час</string>
+    <string name="remind_1440">За день</string>
+    <string name="notifications_off">Уведомления выключены, напоминания не придут</string>
+    <string name="notifications_enable">Включить</string>
+
+    <string name="habits_empty">Добавьте привычку внизу, например «Зарядка», и отмечайте её каждый день.</string>
+    <string name="habits_progress">Сегодня: %1$d из %2$d</string>
+    <string name="habit_hint">Новая привычка</string>
+    <string name="habit_no_streak">Отметьте сегодня, чтобы начать серию</string>
+    <plurals name="habit_streak">
+        <item quantity="one">%1$d день подряд</item>
+        <item quantity="few">%1$d дня подряд</item>
+        <item quantity="many">%1$d дней подряд</item>
+        <item quantity="other">%1$d дня подряд</item>
+    </plurals>
+    <string name="habit_delete_title">Удалить привычку «%1$s»?</string>
+    <string name="habit_delete_text">Вся история отметок тоже удалится.</string>
+
     <string name="focus_start">Запустить таймер</string>
     <string name="focus_pause">Поставить на паузу</string>
     <string name="focus_reset">Сбросить таймер</string>
-
-    <string name="water_title">Вода</string>
-    <string name="water_goal">из %1$d стаканов</string>
-    <string name="water_add">Добавить стакан</string>
-    <string name="water_remove">Убрать стакан</string>
-
-    <string name="tasks_title">Задачи</string>
-    <string name="tasks_empty">Список пуст. Напишите задачу в поле внизу.</string>
-    <string name="task_hint">Новая задача</string>
-    <string name="task_add">Добавить задачу</string>
-    <string name="task_delete">Удалить</string>
-    <string name="task_deleted">Задача удалена</string>
-    <string name="task_undo">Вернуть</string>
-
-    <string-array name="sample_tasks">
-        <item>Разобрать почту</item>
-        <item>Прогулка 30 минут</item>
-        <item>Прочитать 20 страниц</item>
-        <item>Спланировать завтра</item>
-    </string-array>
+    <string name="focus_minutes">%1$d мин</string>
+    <string name="focus_today">Сегодня</string>
+    <string name="focus_week">За 7 дней</string>
+    <string name="focus_hours_minutes">%1$d ч %2$d мин</string>
+    <string name="focus_finished">Фокус-сессия завершена</string>
+    <string name="focus_finished_text">%1$d мин без отвлечений. Время сделать перерыв.</string>
 </resources>

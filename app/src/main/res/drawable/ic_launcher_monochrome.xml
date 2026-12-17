@@ -1,0 +1,91 @@
+<!-- Одноцветный вариант для иконок в цвет темы -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:rotation="10">
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M49.5,20.5H58.5A1.5,1.5 0,0 1,60 22V25.5A1.5,1.5 0,0 1,58.5 27H49.5A1.5,1.5 0,0 1,48 25.5V22A1.5,1.5 0,0 1,49.5 20.5z" />
+        <path
+            android:fillAlpha="0.45"
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M49.5,27H58.5V30C58.5,35 68,36 68,44C68,47 67,49 67,52V62C67,66 68.5,69 68.5,74C68.5,79 68,85 64.5,85C62.5,85 62.5,82.5 60.5,82.5C58.5,82.5 58,85 54,85C50,85 49.5,82.5 47.5,82.5C45.5,82.5 45.5,85 43.5,85C40,85 39.5,79 39.5,74C39.5,69 41,66 41,62V52C41,49 40,47 40,44C40,36 49.5,35 49.5,30z" />
+        <group
+            android:pivotX="54"
+            android:pivotY="56.5"
+            android:rotation="0">
+            <path
+                android:fillColor="#FFFFFFFF"
+                android:pathData="M54,48.2C52,48.2 51.9,51.4 52.6,53.8H55.4C56.1,51.4 56,48.2 54,48.2z" />
+        </group>
+        <group
+            android:pivotX="54"
+            android:pivotY="56.5"
+            android:rotation="40">
+            <path
+                android:fillColor="#FFFFFFFF"
+                android:pathData="M54,48.2C52,48.2 51.9,51.4 52.6,53.8H55.4C56.1,51.4 56,48.2 54,48.2z" />
+        </group>
+        <group
+            android:pivotX="54"
+            android:pivotY="56.5"
+            android:rotation="80">
+            <path
+                android:fillColor="#FFFFFFFF"
+                android:pathData="M54,48.2C52,48.2 51.9,51.4 52.6,53.8H55.4C56.1,51.4 56,48.2 54,48.2z" />
+        </group>
+        <group
+            android:pivotX="54"
+            android:pivotY="56.5"
+            android:rotation="120">
+            <path
+                android:fillColor="#FFFFFFFF"
+                android:pathData="M54,48.2C52,48.2 51.9,51.4 52.6,53.8H55.4C56.1,51.4 56,48.2 54,48.2z" />
+        </group>
+        <group
+            android:pivotX="54"
+            android:pivotY="56.5"
+            android:rotation="160">
+            <path
+                android:fillColor="#FFFFFFFF"
+                android:pathData="M54,48.2C52,48.2 51.9,51.4 52.6,53.8H55.4C56.1,51.4 56,48.2 54,48.2z" />
+        </group>
+        <group
+            android:pivotX="54"
+            android:pivotY="56.5"
+            android:rotation="200">
+            <path
+                android:fillColor="#FFFFFFFF"
+                android:pathData="M54,48.2C52,48.2 51.9,51.4 52.6,53.8H55.4C56.1,51.4 56,48.2 54,48.2z" />
+        </group>
+        <group
+            android:pivotX="54"
+            android:pivotY="56.5"
+            android:rotation="240">
+            <path
+                android:fillColor="#FFFFFFFF"
+                android:pathData="M54,48.2C52,48.2 51.9,51.4 52.6,53.8H55.4C56.1,51.4 56,48.2 54,48.2z" />
+        </group>
+        <group
+            android:pivotX="54"
+            android:pivotY="56.5"
+            android:rotation="280">
+            <path
+                android:fillColor="#FFFFFFFF"
+                android:pathData="M54,48.2C52,48.2 51.9,51.4 52.6,53.8H55.4C56.1,51.4 56,48.2 54,48.2z" />
+        </group>
+        <group
+            android:pivotX="54"
+            android:pivotY="56.5"
+            android:rotation="320">
+            <path
+                android:fillColor="#FFFFFFFF"
+                android:pathData="M54,48.2C52,48.2 51.9,51.4 52.6,53.8H55.4C56.1,51.4 56,48.2 54,48.2z" />
+        </group>
+    </group>
+</vector>

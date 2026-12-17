@@ -15,7 +15,7 @@ import com.example.firsttest.auth.AuthViewModel
 import com.example.firsttest.auth.GoogleAccount
 import com.example.firsttest.auth.SignInNotConfiguredException
 import com.example.firsttest.auth.User
-import com.example.firsttest.home.HomeScreen
+import com.example.firsttest.ui.MainScreen
 import com.example.firsttest.ui.theme.FirstTestTheme
 import java.io.IOException
 import org.junit.Assert.assertEquals
@@ -66,7 +66,7 @@ class AuthFlowTest {
     private fun show(requestAccount: suspend () -> GoogleAccount) = compose.setContent {
         FirstTestTheme {
             AuthGate(viewModel, requestAccount, {}) { user, onSignOut ->
-                HomeScreen(user, onSignOut)
+                MainScreen(user, onSignOut)
             }
         }
     }
@@ -81,7 +81,7 @@ class AuthFlowTest {
         compose.onNodeWithText("Анна").performTextReplacement("Аня")
         compose.onNodeWithText(text(R.string.register_submit)).performClick()
 
-        waitFor(text(R.string.focus_title))
+        waitFor(text(R.string.tab_home))
         assertEquals("Аня", repository.current?.name)
 
         compose.onNodeWithContentDescription(text(R.string.account_menu)).performClick()
@@ -91,7 +91,7 @@ class AuthFlowTest {
 
         compose.waitForIdle()
         compose.onNodeWithText(text(R.string.sign_in_google)).performClick()
-        waitFor(text(R.string.focus_title))
+        waitFor(text(R.string.tab_home))
     }
 
     @Test
